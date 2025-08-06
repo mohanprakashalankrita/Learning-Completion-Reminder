@@ -1,0 +1,76 @@
+print("🔧 EMAIL SETUP HELPER")
+print("=" * 50)
+print()
+
+print("📧 GMAIL APP PASSWORD SETUP (Recommended)")
+print("-" * 30)
+print()
+print("1. Go to: https://myaccount.google.com/security")
+print("2. Sign in with: ajaymalleshforhithub@gmail.com")
+print("3. Make sure '2-Step Verification' is ON")
+print("4. Scroll down to 'App passwords'")
+print("5. Click 'App passwords'")
+print("6. Select 'Mail' from dropdown")
+print("7. Click 'Generate'")
+print("8. Copy the 16-character password (format: abcd efgh ijkl mnop)")
+print()
+
+print("📧 OUTLOOK APP PASSWORD SETUP (Alternative)")
+print("-" * 30)
+print()
+print("1. Go to: https://account.microsoft.com/security")
+print("2. Sign in with: ajaytestforappremainder@outlook.com")
+print("3. Click 'Advanced security options'")
+print("4. Under 'App passwords', click 'Create a new app password'")
+print("5. Choose 'Mail' as the app")
+print("6. Copy the generated password")
+print()
+
+print("📧 SIMPLE ALTERNATIVE: Use Different Email")
+print("-" * 30)
+print()
+print("Create a new Gmail account specifically for this app:")
+print("1. Go to gmail.com")
+print("2. Create a new account (e.g., learningreminder2025@gmail.com)")
+print("3. Enable 2-Factor Authentication")
+print("4. Generate App Password")
+print("5. Use fresh credentials")
+print()
+
+print("🎯 QUICK TEST:")
+print("-" * 30)
+print()
+print("Once you have an App Password, run:")
+print("py test_email_quick.py")
+print()
+print("This will test the email connection before using it in the main app.")
+print()
+
+# Ask user which option they want to try
+print("Which option would you like to try?")
+print("1. Gmail App Password")
+print("2. Outlook App Password") 
+print("3. New Gmail account")
+print("4. Keep using Demo mode (no real emails)")
+print()
+
+choice = input("Enter your choice (1-4): ")
+
+if choice == "1":
+    print("\n✅ Great choice! Gmail is usually reliable.")
+    print("Follow the Gmail setup steps above and let me know the App Password.")
+elif choice == "2":
+    print("\n✅ Good option! Follow the Outlook setup steps above.")
+    print("Let me know if you need help finding the settings.")
+elif choice == "3":
+    print("\n✅ Fresh start approach! This often works best.")
+    print("Create the new account and I'll help you configure it.")
+elif choice == "4":
+    print("\n✅ Demo mode is perfect for testing!")
+    print("You can always add real email sending later.")
+else:
+    print("\n📝 No problem! Take your time to decide.")
+
+print("\n" + "=" * 50)
+print("The demo app is still running at: http://localhost:5000")
+print("You can test the functionality while setting up email.")
